@@ -1,3 +1,6 @@
 [submodule "data/context"]
 	path = data/context
 	url = https://github.com/quanttide/quanttide-context-of-comic-production.git
+[submodule "assets/founder"]
+	path = assets/founder
+	url = https://github.com/quanttide/quanttide-comic-of-founder.git
